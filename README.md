@@ -18,6 +18,23 @@ JARVIS é um agente de IA local que roda no Windows e executa tarefas reais no s
 * **Controla o mouse e teclado:** Clica, digita e navega em qualquer janela.
 * **Lê a tela:** Captura screenshots e entende o que está aberto.
 
+##**Versão Industrial**
+Existe também uma versão especializada:
+**Industrial PRO**, desenvolvida para automação de **máquinas de corte a laser**
+com:
+Monitoramento de produção em tempo real.
+
+Controle de fila de planos de corte.
+
+Aviso de troca de consumíveis (bico/lente).
+
+Consultoria técnica via IA.
+
+Autor
+Gervanio Luis Silva
+
+Operador de laser | Desenvolvedor Python | Empenho em automação
+
 ## Tecnologia
 
 | Componentes | Tecnologia |
