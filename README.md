@@ -1,7 +1,7 @@
 # Python_assistent
 Um assistente em Python para automatizar tarefas diárias no Windows.
 
-# JARVIS (mençao ao genio Stark)
+# JARVIS (mençao ao genio da ficçao Stark)
 ### Assistente Autónomo para Windows
 
 "Automatize qualquer coisa. Só peça."
