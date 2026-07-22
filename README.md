@@ -1,9 +1,9 @@
-# JARVIS
+
 ### Assistente Autónomo para Windows
 
 "Automatize qualquer coisa. Só peça."
 
-JARVIS é um agente de IA local que roda no Windows e executa tarefas reais no seu computador, digitando comandos em linguagem natural, sem código e sem configuração.
+AUTO é um agente de IA local que roda no Windows e executa tarefas reais no seu computador, digitando comandos em linguagem natural, sem código e sem configuração.
 
 ---
 
